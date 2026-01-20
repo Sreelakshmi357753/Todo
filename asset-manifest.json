@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/Todo/static/css/main.925f2ea4.css",
+    "main.js": "/Todo/static/js/main.a8e02bb9.js",
+    "static/js/453.40ad9881.chunk.js": "/Todo/static/js/453.40ad9881.chunk.js",
+    "static/media/baloopaaji2-regular-webfont.woff": "/Todo/static/media/baloopaaji2-regular-webfont.6ee69e188829bb6058e9.woff",
+    "static/media/baloopaaji2-regular-webfont.woff2": "/Todo/static/media/baloopaaji2-regular-webfont.02d4c6e5ab2a27544ab2.woff2",
+    "static/media/delete.svg": "/Todo/static/media/delete.7c228be695c11f912732b47784104350.svg",
+    "static/media/revert.svg": "/Todo/static/media/revert.74d214422cba601d0914891eccdbe4ef.svg",
+    "index.html": "/Todo/index.html",
+    "static/media/plus.svg": "/Todo/static/media/plus.19bbb341fb5456e964a1569924f69873.svg",
+    "static/media/tick-green.svg": "/Todo/static/media/tick-green.b01db653d28ca6c03db027cb8c88498d.svg",
+    "main.925f2ea4.css.map": "/Todo/static/css/main.925f2ea4.css.map",
+    "main.a8e02bb9.js.map": "/Todo/static/js/main.a8e02bb9.js.map",
+    "453.40ad9881.chunk.js.map": "/Todo/static/js/453.40ad9881.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.925f2ea4.css",
+    "static/js/main.a8e02bb9.js"
+  ]
+}
